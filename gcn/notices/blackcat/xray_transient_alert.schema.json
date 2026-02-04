@@ -20,21 +20,6 @@
   ],
   "properties": {
     "$schema": true,
-    "detector_status": {
-      "type": "array",
-      "items": { "$ref": "../core/DetectorStatus.schema.json" },
-      "minItems": 4,
-      "maxItems": 4,
-      "description": "Triggered detectors"
-    },
-    "follow_up_event": {
-      "type": "string",
-      "description": "Name or trigger time of the external trigger that launched the search."
-    },
-    "follow_up_type": {
-      "type": "string",
-      "description": "Type of external trigger that launched the search, eg GW, GRB, etc."
-    },
     "known_source": {
       "type": "string",
       "description": "Name of a known source that this event has been associated to."
@@ -46,14 +31,6 @@
     "image_peak_value": {
       "type": "number",
       "description": "Peak value of the source [image units]"
-    },
-    "image_peak_ra": {
-      "type": "number",
-      "description": "RA of the peak [deg]"
-    },
-    "image_peak_dec": {
-      "type": "number",
-      "description": "DEC of the peak [deg]"
     },
     "source_offset_ra": {
       "type": "number",
